@@ -598,6 +598,7 @@ nav {
 
 .input-group .icon {
     width: 20px;
+    min-width: 20px;
     color: #94a3b8;
     margin: 0 10px;
 }
@@ -624,11 +625,15 @@ nav {
     }
 
     .contact h2 {
-        font-size: 25px;
+        font-size: 20px;
     }
 
     .contact .description {
-        font-size: 16px;
+        font-size: 14px;
+    }
+
+    .input-group {
+        flex-wrap: nowrap;
     }
 
     .input-group input::placeholder {
@@ -640,14 +645,18 @@ nav {
     }
     
     .subscribe-form button {
+        position: relative;
         font-size: 12px;
         padding: 7px 14px;
-        top: 9px;
+        top: 15px;
+        left: 3px;
+        border-radius: 3px;
     }
 }
 /* end contact sectiton  */
 
-
+/* start footer  */
 footer p , footer a {
     color: #D1D1D1;
 }
+/* end footer  */
